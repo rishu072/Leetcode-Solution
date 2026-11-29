@@ -1,20 +1,17 @@
 class Solution {
-    public static final long M = 1000000007L;
     public int countValidStrings(int n, int k) {
-        long firstK = func(26 , k);
-        long K_to_n = func(25 , n - k);
-        return (int) ((firstK * K_to_n) % M);
-    }
-    public static long func(long base , long exp){
-        long res = 1;
-        base = base % M;
-        while(exp > 0){
-            if(exp % 2 == 1){
-                res = (res * base) % M;
-            }
-            base = (base*base) % M;
-            exp /= 2;
+        int num[] = {n,k};
+
+        long mod = 1000000007;
+
+        long ans = 1;
+
+        for(int i = 0; i<num[1]; i++){
+            ans = (ans * 26) % mod;
         }
-        return res;
+        for(int i = num[1]; i<num[0]; i++){
+            ans = (ans * 25) % mod;
+        }
+        return (int) ans;
     }
 }
