@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0054-spiral-matrix) |
 | [0055-jump-game](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0056-merge-intervals) |
+| [0064-minimum-path-sum](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0064-minimum-path-sum) |
 | [0074-search-a-2d-matrix](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0075-sort-colors) |
 | [0118-pascals-triangle](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0118-pascals-triangle) |
@@ -247,6 +248,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0048-rotate-image](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0054-spiral-matrix) |
+| [0064-minimum-path-sum](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0064-minimum-path-sum) |
 | [0074-search-a-2d-matrix](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0074-search-a-2d-matrix) |
 | [0835-image-overlap](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0835-image-overlap) |
 | [1254-number-of-closed-islands](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/1254-number-of-closed-islands) |
@@ -435,6 +437,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0045-jump-game-ii](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0062-unique-paths) |
+| [0064-minimum-path-sum](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0064-minimum-path-sum) |
 | [0115-distinct-subsequences](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0115-distinct-subsequences) |
 | [0118-pascals-triangle](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0118-pascals-triangle) |
 | [0486-predict-the-winner](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0486-predict-the-winner) |
