@@ -133,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0242-valid-anagram) |
+| [0264-ugly-number-ii](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0264-ugly-number-ii) |
 | [0349-intersection-of-two-arrays](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0387-first-unique-character-in-a-string](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0387-first-unique-character-in-a-string) |
@@ -177,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0069-sqrtx) |
 | [0168-excel-sheet-column-title](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0168-excel-sheet-column-title) |
 | [0231-power-of-two](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0231-power-of-two) |
+| [0264-ugly-number-ii](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0264-ugly-number-ii) |
 | [0371-sum-of-two-integers](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0371-sum-of-two-integers) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -378,6 +380,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0215-kth-largest-element-in-an-array) |
+| [0264-ugly-number-ii](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0264-ugly-number-ii) |
 | [0506-relative-ranks](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0506-relative-ranks) |
 | [0912-sort-an-array](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0912-sort-an-array) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
@@ -440,6 +443,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0064-minimum-path-sum](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0064-minimum-path-sum) |
 | [0115-distinct-subsequences](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0115-distinct-subsequences) |
 | [0118-pascals-triangle](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0118-pascals-triangle) |
+| [0264-ugly-number-ii](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0264-ugly-number-ii) |
 | [0486-predict-the-winner](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0486-predict-the-winner) |
 | [0509-fibonacci-number](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0509-fibonacci-number) |
 | [0678-valid-parenthesis-string](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0678-valid-parenthesis-string) |
