@@ -283,6 +283,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0168-excel-sheet-column-title](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0168-excel-sheet-column-title) |
 | [0242-valid-anagram](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0242-valid-anagram) |
 | [0301-remove-invalid-parentheses](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0301-remove-invalid-parentheses) |
+| [0385-mini-parser](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0385-mini-parser) |
 | [0387-first-unique-character-in-a-string](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0387-first-unique-character-in-a-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0424-longest-repeating-character-replacement) |
 | [0678-valid-parenthesis-string](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0678-valid-parenthesis-string) |
@@ -548,6 +549,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0385-mini-parser](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0385-mini-parser) |
 | [1254-number-of-closed-islands](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/1254-number-of-closed-islands) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
@@ -707,6 +709,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0042-trapping-rain-water) |
+| [0385-mini-parser](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0385-mini-parser) |
 | [0678-valid-parenthesis-string](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0921-minimum-add-to-make-parentheses-valid) |
