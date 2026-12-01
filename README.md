@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0238-product-of-array-except-self](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0287-find-the-duplicate-number) |
+| [0313-super-ugly-number](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0313-super-ugly-number) |
 | [0349-intersection-of-two-arrays](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
@@ -179,6 +180,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0168-excel-sheet-column-title](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0168-excel-sheet-column-title) |
 | [0231-power-of-two](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0231-power-of-two) |
 | [0264-ugly-number-ii](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0264-ugly-number-ii) |
+| [0313-super-ugly-number](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0313-super-ugly-number) |
 | [0371-sum-of-two-integers](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0371-sum-of-two-integers) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -444,6 +446,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0115-distinct-subsequences](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0115-distinct-subsequences) |
 | [0118-pascals-triangle](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0118-pascals-triangle) |
 | [0264-ugly-number-ii](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0264-ugly-number-ii) |
+| [0313-super-ugly-number](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0313-super-ugly-number) |
 | [0486-predict-the-winner](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0486-predict-the-winner) |
 | [0509-fibonacci-number](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0509-fibonacci-number) |
 | [0678-valid-parenthesis-string](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0678-valid-parenthesis-string) |
