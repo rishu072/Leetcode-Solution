@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0035-search-insert-position) |
 | [0036-valid-sudoku](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0036-valid-sudoku) |
+| [0037-sudoku-solver](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0039-combination-sum) |
 | [0042-trapping-rain-water](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0045-jump-game-ii) |
@@ -132,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0012-integer-to-roman](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0012-integer-to-roman) |
 | [0036-valid-sudoku](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0036-valid-sudoku) |
+| [0037-sudoku-solver](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0037-sudoku-solver) |
 | [0128-longest-consecutive-sequence](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0217-contains-duplicate) |
@@ -256,6 +258,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0036-valid-sudoku](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0036-valid-sudoku) |
+| [0037-sudoku-solver](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0037-sudoku-solver) |
 | [0048-rotate-image](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0054-spiral-matrix) |
 | [0064-minimum-path-sum](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0064-minimum-path-sum) |
@@ -721,6 +724,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Backtracking
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0039-combination-sum) |
 | [0051-n-queens](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0051-n-queens) |
 | [0052-n-queens-ii](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0052-n-queens-ii) |
@@ -785,6 +789,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Algorithm X
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0037-sudoku-solver) |
 | [0051-n-queens](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0051-n-queens) |
 | [0052-n-queens-ii](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0052-n-queens-ii) |
 ## Data Stream
@@ -807,4 +812,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/1201-ugly-number-iii) |
+## Dancing Links
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0037-sudoku-solver) |
 <!---LeetCode Topics End-->
