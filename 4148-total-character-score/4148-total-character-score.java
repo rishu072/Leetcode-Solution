@@ -1,19 +1,22 @@
 class Solution {
     public int calculateScore(String word, String chars, int[] limits) {
-        int ans = 0;
+      int[] remaining = new int[26];
 
         for (int i = 0; i < chars.length(); i++) {
-            int count = 0;
-
-            for (int j = 0; j < word.length(); j++) {
-                if (word.charAt(j) == chars.charAt(i)) {
-                    count++;
-                }
-            }
-
-            ans += Math.min(count, limits[i]);
+            remaining[chars.charAt(i) - 'a'] = limits[i];
         }
 
-        return ans;
+        int ans = 0;
+
+        for (char ch : word.toCharArray()) {
+            int index = ch - 'a';
+
+            if (remaining[index] > 0) {
+                ans++;
+                remaining[index]--;
+            }
+        }
+
+        return ans;  
     }
 }
