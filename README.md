@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0485-max-consecutive-ones](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0485-max-consecutive-ones) |
 | [0486-predict-the-winner](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0486-predict-the-winner) |
+| [0494-target-sum](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0494-target-sum) |
 | [0506-relative-ranks](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0506-relative-ranks) |
 | [0540-single-element-in-a-sorted-array](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0540-single-element-in-a-sorted-array) |
 | [0560-subarray-sum-equals-k](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0560-subarray-sum-equals-k) |
@@ -485,6 +486,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0264-ugly-number-ii](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0264-ugly-number-ii) |
 | [0313-super-ugly-number](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0313-super-ugly-number) |
 | [0486-predict-the-winner](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0486-predict-the-winner) |
+| [0494-target-sum](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0494-target-sum) |
 | [0509-fibonacci-number](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0509-fibonacci-number) |
 | [0678-valid-parenthesis-string](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0678-valid-parenthesis-string) |
 | [0877-stone-game](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0877-stone-game) |
@@ -763,6 +765,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0051-n-queens](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0051-n-queens) |
 | [0052-n-queens-ii](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0052-n-queens-ii) |
 | [0301-remove-invalid-parentheses](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0301-remove-invalid-parentheses) |
+| [0494-target-sum](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0494-target-sum) |
 | [1096-brace-expansion-ii](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/1096-brace-expansion-ii) |
 ## Stack
 |  |
@@ -852,4 +855,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0037-sudoku-solver) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0494-target-sum) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0494-target-sum](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0494-target-sum) |
 <!---LeetCode Topics End-->
