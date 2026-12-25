@@ -206,6 +206,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0486-predict-the-winner](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0486-predict-the-winner) |
 | [0509-fibonacci-number](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0509-fibonacci-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0628-maximum-product-of-three-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0877-stone-game) |
 | [1201-ugly-number-iii](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/1201-ugly-number-iii) |
@@ -250,6 +251,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0231-power-of-two) |
 | [0287-find-the-duplicate-number](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0287-find-the-duplicate-number) |
 | [0371-sum-of-two-integers](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0371-sum-of-two-integers) |
+| [0672-bulb-switcher-ii](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0672-bulb-switcher-ii) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 | [1386-cinema-seat-allocation](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/1386-cinema-seat-allocation) |
 | [2351-first-letter-to-appear-twice](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/2351-first-letter-to-appear-twice) |
@@ -611,6 +613,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0385-mini-parser](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0385-mini-parser) |
+| [0672-bulb-switcher-ii](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0672-bulb-switcher-ii) |
 | [0733-flood-fill](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0733-flood-fill) |
 | [1254-number-of-closed-islands](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/1254-number-of-closed-islands) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/1448-count-good-nodes-in-binary-tree) |
@@ -621,6 +624,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0301-remove-invalid-parentheses](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0301-remove-invalid-parentheses) |
+| [0672-bulb-switcher-ii](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0672-bulb-switcher-ii) |
 | [0733-flood-fill](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0733-flood-fill) |
 | [1096-brace-expansion-ii](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/1096-brace-expansion-ii) |
 | [1254-number-of-closed-islands](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/1254-number-of-closed-islands) |
