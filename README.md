@@ -86,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1929-concatenation-of-array](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/1929-concatenation-of-array) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [1980-find-unique-binary-string](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/1980-find-unique-binary-string) |
 | [2029-stone-game-ix](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/2029-stone-game-ix) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -171,6 +172,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [1980-find-unique-binary-string](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/1980-find-unique-binary-string) |
 | [2295-replace-elements-in-an-array](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/2295-replace-elements-in-an-array) |
 | [2351-first-letter-to-appear-twice](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/2351-first-letter-to-appear-twice) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
@@ -350,6 +352,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [1980-find-unique-binary-string](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/1980-find-unique-binary-string) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/2213-longest-substring-of-one-repeating-character) |
@@ -797,6 +800,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0494-target-sum](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0494-target-sum) |
 | [0784-letter-case-permutation](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/0784-letter-case-permutation) |
 | [1096-brace-expansion-ii](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/1096-brace-expansion-ii) |
+| [1980-find-unique-binary-string](https://github.com/rishu072/https-github.com-rishu072-Leetcode072/tree/master/1980-find-unique-binary-string) |
 ## Stack
 |  |
 | ------- |
